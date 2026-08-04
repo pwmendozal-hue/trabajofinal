@@ -15,9 +15,9 @@
         }
 
         body {
-            font-family: Arial, Helvetica, sans-serif;
-            color: #333333;
-            background-color: #f4f6f9;
+            font-family: 'Consolas', 'Courier New', monospace, sans-serif;
+            color: #1e293b;
+            background-color: #cbd5e1; /* Fondo gris claro similar a la captura */
         }
 
         html {
@@ -30,10 +30,10 @@
             padding: 0 20px;
         }
 
-        /* --- NAVBAR --- */
+        /* --- NAVBAR ESTILO OSCURO (SEGÚN IMAGEN) --- */
         .header {
-            background-color: #2c3e50;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+            background-color: #111827; /* Azul noche / negro */
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
             position: sticky;
             top: 0;
             z-index: 1000;
@@ -43,36 +43,41 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            height: 60px;
+            height: 55px;
         }
 
         .brand-logo {
-            font-size: 1.3rem;
+            font-size: 1.25rem;
             font-weight: bold;
-            color: #ffffff;
+            color: #94a3b8;
             text-decoration: none;
+            letter-spacing: 0.5px;
         }
 
         .brand-logo span {
-            color: #3498db;
+            color: #2563eb; /* Azul encendido 'Sitio' */
         }
 
         .nav-menu {
             display: flex;
             list-style: none;
-            gap: 25px;
+            gap: 15px;
         }
 
         .nav-link {
             text-decoration: none;
-            color: #ecf0f1;
+            color: #94a3b8;
             font-weight: 500;
-            font-size: 0.95rem;
-            transition: color 0.3s ease;
+            font-size: 0.9rem;
+            padding: 6px 14px;
+            border-radius: 6px;
+            transition: all 0.2s ease;
         }
 
-        .nav-link:hover {
-            color: #3498db;
+        /* Estilo 'pill' o botón activo/hover como en la captura */
+        .nav-link:hover, .nav-link.active {
+            background-color: #1f2937;
+            color: #f3f4f6;
         }
 
         /* --- CONTENIDO PRINCIPAL --- */
@@ -81,70 +86,54 @@
         }
 
         #titlep {
-            font-weight: 600;
-            color: #2c3e50;
+            font-weight: bold;
+            color: #0f172a;
             margin-bottom: 20px;
             font-size: 1.8rem;
         }
 
-        /* --- TARJETA DE INTRODUCCIÓN CON SOMBRA Y BORDE --- */
+        /* --- TARJETA DE INTRODUCCIÓN --- */
         .tarjeta-parrafo {
-            border: 1px solid #dcdfe6;
-            padding: 22px;
+            border: 1px solid #94a3b8;
+            padding: 20px;
             border-radius: 8px;
             margin-bottom: 30px;
-            background-color: #ffffff;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-            transition: box-shadow 0.3s ease, transform 0.3s ease;
-        }
-
-        .tarjeta-parrafo:hover {
-            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
-            transform: translateY(-2px);
+            background-color: #e2e8f0;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
         }
 
         .tarjeta-parrafo p {
             line-height: 1.6;
-            color: #4a5568;
+            color: #334155;
             font-size: 0.95rem;
         }
 
-        .tarjeta-parrafo p strong {
-            color: #1a202c;
-        }
-
         /* --- SECCIONES Y CONTENEDORES --- */
-        #lenguajes, #frameworks, #os {
-            padding-top: 15px;
-        }
-
         #lenguajes h1, #frameworks h1, #os h1 {
-            font-size: 1.4rem;
-            font-weight: 600;
-            margin-bottom: 12px;
-            color: #2c3e50;
+            font-size: 1.6rem;
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: #0f172a;
         }
 
-        /* CONTENEDOR EN GRID PARA LAS TARJETAS */
         #visorlenguajes, 
         #visorframeworks, 
         #visorsoperativos {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
             gap: 20px;
-            border: 1px solid #dcdfe6;
+            border: 1px solid #94a3b8;
             padding: 20px;
             border-radius: 8px;
             margin-bottom: 35px;
-            background-color: #ffffff;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+            background-color: #e2e8f0;
         }
 
-        /* TARJETAS INDIVIDUALES (DIPs) CON EFECTO HOJA DE PAPEL */
+        /* TARJETAS INDIVIDUALES */
         #visorlenguajes > div, 
         #visorframeworks > div, 
         #visorsoperativos > div {
-            border: 1px solid #e2e8f0;
+            border: 1px solid #cbd5e1;
             padding: 20px 15px;
             text-align: center;
             border-radius: 8px;
@@ -152,28 +141,28 @@
             display: flex;
             flex-direction: column;
             align-items: center;
-            box-shadow: 0 3px 6px rgba(0, 0, 0, 0.06);
-            transition: transform 0.25s ease, box-shadow 0.25s ease;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
         }
 
         #visorlenguajes > div:hover, 
         #visorframeworks > div:hover, 
         #visorsoperativos > div:hover {
             transform: translateY(-4px);
-            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+            box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
         }
 
-        /* IMÁGENES REDONDEADAS DE CADA TARJETA */
+        /* IMÁGENES REDONDEADAS */
         #visorlenguajes div img, 
         #visorframeworks div img, 
         #visorsoperativos div img {
             width: 75px;
             height: 75px;
             border-radius: 50%;
-            border: 2px solid #e2e8f0;
+            border: 2px solid #cbd5e1;
             object-fit: cover;
             object-position: center;
-            margin-bottom: 14px;
+            margin-bottom: 12px;
             display: block;
             background-color: #f8fafc;
         }
@@ -183,21 +172,21 @@
         #visorsoperativos h4 {
             margin: 0 0 8px 0;
             font-size: 1.05rem;
-            font-weight: 600;
-            color: #2c3e50;
+            font-weight: bold;
+            color: #0f172a;
         }
 
         #visorlenguajes p, 
         #visorframeworks p, 
         #visorsoperativos p {
             font-size: 0.85rem;
-            color: #64748b;
+            color: #475569;
             line-height: 1.4;
         }
 
         /* --- FOOTER --- */
         .footer {
-            background-color: #2c3e50;
+            background-color: #111827;
             color: #ffffff;
             padding: 30px 0 15px;
             margin-top: 30px;
@@ -212,12 +201,12 @@
 
         .footer-col h4 {
             margin-bottom: 10px;
-            color: #3498db;
+            color: #2563eb;
         }
 
         .footer-col p, .footer-col ul {
             font-size: 0.85rem;
-            color: #bdc3c7;
+            color: #94a3b8;
             line-height: 1.6;
         }
 
@@ -226,7 +215,7 @@
         }
 
         .footer-col a {
-            color: #bdc3c7;
+            color: #94a3b8;
             text-decoration: none;
         }
 
@@ -237,8 +226,8 @@
         .footer-bottom {
             text-align: center;
             font-size: 0.8rem;
-            color: #7f8c8d;
-            border-top: 1px solid #34495e;
+            color: #64748b;
+            border-top: 1px solid #1f2937;
             padding-top: 15px;
         }
 
@@ -267,7 +256,7 @@
             <a href="#" class="brand-logo">Mi<span>Sitio</span></a>
             <nav>
                 <ul class="nav-menu" id="nav-menu">
-                    <li class="nav-item"><a href="#lenguajes" class="nav-link">Lenguajes</a></li>
+                    <li class="nav-item"><a href="#lenguajes" class="nav-link active">Lenguajes</a></li>
                     <li class="nav-item"><a href="#frameworks" class="nav-link">Frameworks</a></li>
                     <li class="nav-item"><a href="#os" class="nav-link">S.Operativos</a></li>
                 </ul>
@@ -306,27 +295,27 @@
             </div>
             <div id="visorlenguajes">
                 <div>
-                    <img src="imagenes/lenguajes/csharp.jpg" alt="C Sharp">
+                    <img src="csharp.jpg" alt="C Sharp">
                     <h4>C Sharp</h4>
                     <p>Lenguaje multiparadigma desarrollado por Microsoft para la plataforma .NET.</p>
                 </div>
                 <div>
-                    <img src="imagenes/lenguajes/java.jpg" alt="Java">
+                    <img src="java.jpg" alt="Java">
                     <h4>Java</h4>
                     <p>Lenguaje orientado a objetos enfocado en la portabilidad entre plataformas.</p>
                 </div>
                 <div>
-                    <img src="imagenes/lenguajes/js.jpg" alt="JavaScript">
+                    <img src="js.jpg" alt="JavaScript">
                     <h4>JavaScript</h4>
                     <p>Lenguaje clave para el desarrollo web interactivo en el cliente y servidor.</p>
                 </div>
                 <div>
-                    <img src="imagenes/lenguajes/php.jpg" alt="PHP">
+                    <img src="php.jpg" alt="PHP">
                     <h4>PHP</h4>
                     <p>Lenguaje de programación del lado del servidor ampliamente usado en la web.</p>
                 </div>
                 <div>
-                    <img src="imagenes/lenguajes/python.jpg" alt="Python">
+                    <img src="python.jpg" alt="Python">
                     <h4>Python</h4>
                     <p>Lenguaje versátil y de sintaxis limpia usado en IA, web y ciencia de datos.</p>
                 </div>
@@ -338,27 +327,27 @@
             </div>
             <div id="visorframeworks">
                 <div>
-                    <img src="imagenes/frameworks/angular.jpg" alt="Angular">
+                    <img src="angular.jpg" alt="Angular">
                     <h4>Angular</h4>
                     <p>Framework de desarrollo web creado por Google para aplicaciones SPA.</p>
                 </div>
                 <div>
-                    <img src="imagenes/frameworks/django.jpg" alt="Django">
+                    <img src="django.jpg" alt="Django">
                     <h4>Django</h4>
                     <p>Framework web de alto nivel basado en Python enfocado en rapidez y diseño limpio.</p>
                 </div>
                 <div>
-                    <img src="imagenes/frameworks/laravel.jpg" alt="Laravel">
+                    <img src="laravel.jpg" alt="Laravel">
                     <h4>Laravel</h4>
                     <p>Framework de desarrollo web en PHP con sintaxis elegante y expresiva.</p>
                 </div>
                 <div>
-                    <img src="imagenes/frameworks/svelty.jpg" alt="Svelte">
+                    <img src="svelty.jpg" alt="Svelte">
                     <h4>Svelte</h4>
                     <p>Compilador que convierte componentes en código JavaScript eficiente sin Virtual DOM.</p>
                 </div>
                 <div>
-                    <img src="imagenes/frameworks/vue.jpg" alt="Vue.js">
+                    <img src="vue.jpg" alt="Vue.js">
                     <h4>Vue.js</h4>
                     <p>Framework progresivo de JavaScript para la construcción de interfaces de usuario.</p>
                 </div>
@@ -370,27 +359,27 @@
             </div>
             <div id="visorsoperativos">
                 <div>
-                    <img src="imagenes/soperativos/android.jpg" alt="Android">
+                    <img src="android.jpg" alt="Android">
                     <h4>Android</h4>
                     <p>Sistema operativo móvil desarrollado por Google basado en el núcleo Linux.</p>
                 </div>
                 <div>
-                    <img src="imagenes/soperativos/ios.jpg" alt="iOS">
+                    <img src="ios.jpg" alt="iOS">
                     <h4>iOS</h4>
                     <p>Sistema operativo móvil de Apple exclusivo para sus dispositivos iPhone.</p>
                 </div>
                 <div>
-                    <img src="imagenes/soperativos/linux.jpg" alt="Linux">
+                    <img src="linux.jpg" alt="Linux">
                     <h4>Linux</h4>
                     <p>Sistema operativo de código abierto ampliamente utilizado en servidores y desarrollo.</p>
                 </div>
                 <div>
-                    <img src="imagenes/soperativos/macos.jpg" alt="macOS">
+                    <img src="macos.jpg" alt="macOS">
                     <h4>macOS</h4>
                     <p>Sistema operativo de escritorio desarrollado por Apple para sus computadoras Mac.</p>
                 </div>
                 <div>
-                    <img src="imagenes/soperativos/windows.jpg" alt="Windows">
+                    <img src="windows.jpg" alt="Windows">
                     <h4>Windows</h4>
                     <p>Sistema operativo dominante en el entorno empresarial y de videojuegos.</p>
                 </div>
